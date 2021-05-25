@@ -1,7 +1,7 @@
 - Home Dashboard - users have access to a dashboard displaying graphs showing their stats on the problems they've solved
   - users are able to see a chart showing progress they've made for each category based on how many questions have been marked as "solved".
     - graph will be a bar chart showing how far they are for each category.
-  - users are able to see a chart showing which progress made in total based on how many questions have been marked as "solved".
+  - users are able to see statistical information on problems solved and problems awaiting solution. 
     - graph will be a doughnut style chart showing percentage of how far along the user is.
   - users are able to click on the different category components to get access to problems.
   - users are able to see how many questions they've solved and how many they have remaining.
