@@ -13,6 +13,8 @@
   - problems allow users to check off a problem that has been studied.
   - users are able to place problems in a "problems to review" list.
   - users are able to mark a problem as "solved" or "unsolved".
+- Reviews - problems checked as "review" will be placed here
+  - users will be able to delete a problem from their review list.
 - Profile Page
   - users will have a profile page with a bio and profile picture.
   - users will have access to their "problems to review" list.
