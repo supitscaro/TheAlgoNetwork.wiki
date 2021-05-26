@@ -1,5 +1,7 @@
-Home Page
+<div align="center>
+<h2> Home Page </h2>
 <a href="https://ibb.co/4sQ6pFC"><img src="https://i.ibb.co/s5B0qgc/Home-Page.png" alt="Home-Page" border="0"></a>
+</div>
 
 Specific Problem Page
 <a href="https://ibb.co/XWCMGMG"><img src="https://i.ibb.co/RgDdJdJ/Problem-Page.png" alt="Problem-Page" border="0"></a>
