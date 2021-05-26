@@ -3,8 +3,9 @@
     - graph will be a bar chart showing how far they are for each category.
   - users are able to see statistical information on problems solved and problems awaiting solution. 
     - graph will be a doughnut style chart showing percentage of how far along the user is.
+  - users are able to see how many questions they've solved based on difficulty level.
+    - graph will be horizontal bar graph showing progress for each difficulty level.
   - users are able to click on the different category components to get access to problems.
-  - users are able to see how many questions they've solved and how many they have remaining.
 - Problems - problems are placed in different components based on categories
   - problem components will have algorithm problems with title, description and solution.
   - problems have a solution that is hidden in a dropdown list.
