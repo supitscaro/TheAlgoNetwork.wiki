@@ -21,6 +21,7 @@
 | difficulty     | string        | not null, unique     |
 | title          | string        | not null, unique     |
 | description    | string	 | not null, unique     |
+| solution       | string	 | not null, unique     |
 | solved         | boolean	 | not null             |
 | users_id       | int	         | not null             |
 | reviews_id     | int	         | not null             |
