@@ -18,3 +18,6 @@ accessing the database from the backend
 ## [Frontend Routes](https://github.com/CaroMen/TheAlgoNetwork/wiki/Frontend-Routes)
 
 Routes that return an HTML page that the user can interact with
+
+## [Components List](https://github.com/CaroMen/TheAlgoNetwork/wiki/Components-List)
+
