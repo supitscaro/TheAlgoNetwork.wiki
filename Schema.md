@@ -21,10 +21,9 @@
 | difficulty     | string        | not null, unique     |
 | title          | string        | not null, unique     |
 | description    | string	 | not null, unique     |
+| language       | string	 | not null, unique     |
 | solution       | string	 | not null, unique     |
-| solved         | boolean	 | not null             |
 | users_id       | int	         | not null             |
-| reviews_id     | int	         | not null             |
 | created_at     | datetime	 | not null             |
 | updated_at     | datetime	 | not null             |
 
@@ -33,7 +32,23 @@
 | column name    | data type     |        details       |
 | -------------- | ------------- | -------------------- | 
 | id             | int           | not null, primary key|
+| review         | boolean       | not null             |
 | users_id       | int	         | not null             |
 | problems_id    | int	         | not null             |
 | created_at     | datetime	 | not null             |
 | updated_at     | datetime	 | not null             |
+- users_id references the User table
+- problems_id references the Problems table
+
+### Solved
+
+| column name    | data type     |        details       |
+| -------------- | ------------- | -------------------- | 
+| id             | int           | not null, primary key|
+| solved_problem | boolean       | not null             |
+| users_id       | int	         | not null             |
+| problems_id    | int	         | not null             |
+| created_at     | datetime	 | not null             |
+| updated_at     | datetime	 | not null             |
+- users_id references the User table
+- problems_id references the Problems table
