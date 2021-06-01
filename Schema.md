@@ -23,7 +23,6 @@
 | description    | string	 | not null, unique     |
 | language       | string	 | not null, unique     |
 | solution       | string	 | not null, unique     |
-| users_id       | int	         | not null             |
 | created_at     | datetime	 | not null             |
 | updated_at     | datetime	 | not null             |
 
